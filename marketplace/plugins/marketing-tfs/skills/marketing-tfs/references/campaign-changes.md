@@ -1,0 +1,2 @@
+# Campaign change proposals
+Read the actual report, targets and current settings where available. Draft a change table with account/campaign identifiers, current value, proposed value, rationale, supporting evidence, risk, monitoring period and rollback condition. Unknown settings remain unknown. Estimate budget effects only from known values. This workflow produces proposals for review; even an approved proposal does not execute account changes, launch a paid campaign or spend money. Present the proposed options through show_results when using the panel.

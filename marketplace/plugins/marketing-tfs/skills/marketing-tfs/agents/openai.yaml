@@ -1,0 +1,6 @@
+interface:
+  display_name: "Marketing TFs"
+  short_description: "Thương hiệu → Yêu cầu → Duyệt, ngay trong Codex"
+  default_prompt: "Dùng $marketing-tfs để bắt đầu quy trình Marketing TFs."
+policy:
+  allow_implicit_invocation: false

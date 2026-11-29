@@ -1,0 +1,2 @@
+# Competitor ads
+Identify the named competitors and their official websites or advertiser pages. Inspect available public ad pages and landing pages with web tools. Record exact URL, observation date, format, hook, offer, CTA and landing page. If the ad library is inaccessible, state the inaccessible scope and analyze only material actually read. Do not interpret longevity or quantity as evidence of sales, spend or profitability. Separate observed examples from ideas proposed for the user's brand. Do not claim daily monitoring exists.

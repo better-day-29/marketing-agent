@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "marketing-tfs": {
+      "command": "powershell.exe",
+      "args": [
+        "-NoProfile",
+        "-ExecutionPolicy",
+        "Bypass",
+        "-Command",
+        "$ErrorActionPreference='Stop'; $pluginLaunchRoot=if($env:MARKETING_TFS_PLUGIN_ROOT){$env:MARKETING_TFS_PLUGIN_ROOT}elseif($env:CLAUDE_PLUGIN_ROOT){$env:CLAUDE_PLUGIN_ROOT}else{$userCodexRoot=if($env:CODEX_HOME){$env:CODEX_HOME}else{Join-Path $env:USERPROFILE '.codex'}; Join-Path $userCodexRoot 'plugins/cache/personal-marketing/marketing-tfs/0.5.0'}; & (Join-Path $pluginLaunchRoot 'run-mcp.ps1')"
+      ]
+    }
+  }
+}

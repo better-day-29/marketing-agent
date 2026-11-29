@@ -1,0 +1,2 @@
+# Competitor teardown
+Start with one competitor and one funnel. Trace the public ad or acquisition page to landing page, pricing and visible conversion step. Record content hierarchy, trust signals, friction, objections and mobile accessibility only from observable evidence. Distinguish a visual review from a conversion measurement. Explain which ideas could transfer to the selected offer and why. Produce an evidence table and prioritized experiments, without duplicating protected assets or inventing performance.

@@ -1,0 +1,14 @@
+{
+  "name": "marketing-tfs-local",
+  "owner": {
+    "name": "Marketing TFs"
+  },
+  "plugins": [
+    {
+      "name": "marketing-tfs",
+      "source": "./plugins/marketing-tfs",
+      "version": "0.5.0",
+      "description": "Nine marketing workflows with bilingual UI and chat review."
+    }
+  ]
+}

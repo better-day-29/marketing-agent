@@ -1,0 +1,16 @@
+{
+  "name": "marketing-tfs",
+  "version": "0.5.0",
+  "description": "Quy trình marketing trong Codex với bảng Thương hiệu, Yêu cầu và Duyệt.",
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "requires_local_executor": true,
+  "interface": {
+    "displayName": "Marketing TFs",
+    "shortDescription": "Thương hiệu → Yêu cầu → Duyệt",
+    "longDescription": "Chín chức năng marketing, bảng tương tác cạnh cuộc chat, nhận tư liệu gốc và lựa chọn phương án. AI dùng công cụ trong phiên chat. Không đăng bài, hẹn giờ hoặc chạy quảng cáo.",
+    "category": "Productivity",
+    "capabilities": ["Read", "Write"],
+    "defaultPrompt": ["@MarketingTFs Bắt đầu", "Marketing TFs, nghiên cứu đối thủ và đề xuất ý tưởng quảng cáo."]
+  }
+}

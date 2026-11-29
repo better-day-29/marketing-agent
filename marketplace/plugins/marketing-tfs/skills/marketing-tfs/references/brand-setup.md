@@ -1,0 +1,2 @@
+# Brand setup
+Ask for the brand or client name, then only facts needed for the current task: offer, audience, region, language, desired conversion and evidence. Accept social links and free-form context in the panel or chat. Use save_brand when the user requests saving/managing the profile. Do not ask users to prepare directories. Keep unknown facts unknown and preserve existing unrelated fields. Separate clients and brands. For a first fanpage, draft the about section, CTA and initial posts when requested. This plugin does not connect social accounts, publish or schedule.

@@ -1,0 +1,2 @@
+# Competitor positioning
+Use actual company/product pages and the selected brand context. For each competitor record audience, problem, promise, mechanism, price if verified and proof shown. Cite each row. Identify a potential gap and list the assumptions behind it. Propose a positioning statement and a small validation experiment such as customer interviews or message testing. Unknown competitor economics remain unknown. Include counterexamples that would undermine the recommendation.

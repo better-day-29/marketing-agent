@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Marketing TFs</title><style>/* WORKSPACE_CSS */</style>
+</head>
+<body>
+<main id="workspace">
+  <section id="brand-step" aria-labelledby="brand-heading">
+    <div class="section-heading">
+      <span class="step">01</span><h2 id="brand-heading" data-i18n="brand"></h2>
+      <div class="language-switch" role="group" data-i18n-label="language">
+        <button type="button" lang="en" data-language="en" aria-pressed="false">EN</button>
+        <button type="button" lang="vi" data-language="vi" aria-pressed="true">VI</button>
+      </div>
+    </div>
+    <input id="brand" aria-labelledby="brand-heading" list="brand-list" maxlength="120" data-i18n-placeholder="brandPlaceholder"><datalist id="brand-list"></datalist>
+    <label for="context" data-i18n="context"></label>
+    <textarea id="context" rows="5" maxlength="20000" data-i18n-placeholder="contextPlaceholder"></textarea>
+    <div class="actions"><button type="button" id="analyze-brand" class="primary" disabled data-i18n="analyzeBrand"></button><button type="button" id="load-brand" disabled data-i18n="loadBrand"></button></div>
+    <p class="hint" data-i18n="brandPrivacy"></p>
+  </section>
+  <section id="request-step" aria-labelledby="request-heading">
+    <div class="section-heading"><span class="step">02</span><h2 id="request-heading" data-i18n="requestHeading"></h2></div>
+    <div id="capabilities" class="capabilities" role="group" data-i18n-label="capabilities"></div>
+    <form id="brief-form" novalidate>
+      <label for="workflow" data-i18n="workflow"></label>
+      <select id="workflow"><option value="campaign" data-i18n="campaign"></option></select>
+      <label for="request"><span data-i18n="request"></span> <span aria-hidden="true">*</span></label>
+      <textarea id="request" rows="4" maxlength="20000" data-i18n-placeholder="requestPlaceholder" aria-required="true"></textarea>
+      <div id="campaign-fields">
+        <label for="subject"><span data-i18n="subject"></span> <span aria-hidden="true">*</span></label><input id="subject" maxlength="20000" data-i18n-placeholder="subjectPlaceholder" aria-required="true">
+        <div class="field-grid"><div><label for="platform"><span data-i18n="platform"></span> <span aria-hidden="true">*</span></label><input id="platform" maxlength="20000" data-i18n-placeholder="platformPlaceholder" aria-required="true"></div><div><label for="audience"><span data-i18n="audience"></span> <span aria-hidden="true">*</span></label><input id="audience" maxlength="20000" data-i18n-placeholder="audiencePlaceholder" aria-required="true"></div></div>
+      </div>
+      <label for="asset-mode" data-i18n="assetMode"></label>
+      <select id="asset-mode"><option value="ideas" data-i18n="ideas"></option><option value="generate" data-i18n="generate"></option><option value="edit" data-i18n="edit"></option></select>
+      <div id="design-fields" hidden>
+        <label for="media-type"><span data-i18n="mediaType"></span> <span aria-hidden="true">*</span></label>
+        <select id="media-type" aria-required="true"><option value="" data-i18n="mediaTypePlaceholder"></option><option value="image" data-i18n="image"></option><option value="video" data-i18n="video"></option><option value="both" data-i18n="both"></option></select>
+        <label for="design"><span data-i18n="design"></span> <span aria-hidden="true">*</span></label>
+        <textarea id="design" rows="3" maxlength="20000" data-i18n-placeholder="designPlaceholder" aria-required="true"></textarea>
+      </div>
+      <div class="field-grid attachments">
+        <div>
+          <p class="file-label"><span data-i18n="images"></span> <span class="optional" data-i18n="optional"></span></p>
+          <input id="images" type="file" accept="image/png,image/jpeg,image/webp,image/gif" multiple hidden>
+          <button id="images-picker" class="file-picker" type="button" aria-describedby="images-hint" data-i18n="chooseImages"></button>
+          <small id="images-hint" data-i18n="imagesHint"></small>
+        </div>
+        <div>
+          <p class="file-label"><span data-i18n="videos"></span> <span class="optional" data-i18n="optional"></span></p>
+          <input id="videos" type="file" accept="video/mp4,video/quicktime,video/webm" multiple hidden>
+          <button id="videos-picker" class="file-picker" type="button" aria-describedby="videos-hint" data-i18n="chooseVideos"></button>
+          <small id="videos-hint" data-i18n="videosHint"></small>
+        </div>
+      </div>
+      <p id="file-status" class="hint" aria-live="polite" data-i18n="fileInitial"></p>
+      <p class="hint" data-i18n="mediaHint"></p>
+      <p id="form-error" class="error" role="alert"></p>
+      <button id="submit-request" type="submit" class="primary" disabled data-i18n="submit"></button>
+      <p id="connection" class="status" role="status" data-i18n="connecting"></p>
+    </form>
+  </section>
+  <section id="review-step" aria-labelledby="review-heading">
+    <div class="section-heading"><span class="step">03</span><div><h2 id="review-heading" data-i18n="review"></h2><p data-i18n="reviewHint"></p></div></div>
+    <div id="results"><p class="empty" data-i18n="emptyResults"></p></div>
+    <label for="revision"><span data-i18n="revision"></span> <span class="optional" data-i18n="optional"></span></label><textarea id="revision" rows="3" data-i18n-placeholder="revisionPlaceholder"></textarea>
+    <div class="actions"><button type="button" id="revise" disabled data-i18n="revise"></button></div>
+    <p id="review-status" class="hint" role="status"></p>
+  </section>
+</main>
+<script>/* I18N_JS */</script>
+<script>/* WORKSPACE_JS */</script>
+</body></html>
