@@ -17,3 +17,7 @@ Requires Windows and Python 3.10+. The corresponding host application must alrea
 Explicit brand → user brief → research/content production → review in chat. No publishing, scheduling or ad spending. Customer profiles, credentials, sessions and uploads are not included.
 
 Plugin source: `marketplace/plugins/marketing-tfs/`. Skill: `marketplace/plugins/marketing-tfs/skills/marketing-tfs/SKILL.md`.
+
+## How to use
+
+Call the plugin and type Start then send
